@@ -3,6 +3,9 @@
   <h1>VortexMac</h1>
   <p><strong>A fast, native macOS mod manager for Steam games — SwiftUI app + Rust engine, powered by APFS copy-on-write clones.</strong></p>
   <p>
+    <a href="https://github.com/Zdyie/vortex-mac/releases/latest">
+      <img src="https://img.shields.io/github/v/release/Zdyie/vortex-mac?include_prereleases&label=download" alt="Latest Release" />
+    </a>
     <a href="https://github.com/Zdyie/vortex-mac/actions/workflows/ci.yml">
       <img src="https://github.com/Zdyie/vortex-mac/actions/workflows/ci.yml/badge.svg" alt="CI" />
     </a>
@@ -11,6 +14,9 @@
     <a href="LICENSE">
       <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" />
     </a>
+  </p>
+  <p>
+    <img src="docs/screenshot.png" alt="VortexMac 3-pane macOS interface showing Hollow Knight Silksong mods and conflict resolution" width="900" />
   </p>
 </div>
 
@@ -43,12 +49,16 @@ flowchart LR
 
 ## Quick Start
 
-### Requirements
-- **macOS 14 (Sonoma)** or newer (Apple Silicon or Intel)
-- **Xcode Command Line Tools** (`xcode-select --install`)
-- **Rust toolchain** (`cargo`)
+### Download Prebuilt App (macOS 14+, Apple Silicon)
+1. Grab **`VortexMac-*.zip`** from [**Releases**](https://github.com/Zdyie/vortex-mac/releases/latest), unzip it, and move `VortexMac.app` to `/Applications`.
+2. Since builds aren't Apple-notarized yet, clear Gatekeeper quarantine once in Terminal:
+   ```sh
+   xattr -cr /Applications/VortexMac.app
+   ```
+3. Open **VortexMac** from Applications.
 
-### Build & Launch the App
+### Build from Source
+Requires **macOS 14+**, **Xcode Command Line Tools** (`xcode-select --install`), and **Rust** (`cargo`):
 ```sh
 git clone https://github.com/Zdyie/vortex-mac.git
 cd vortex-mac

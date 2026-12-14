@@ -1,0 +1,53 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release-macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Build VortexMac.app
+        env:
+          REGISTER_NXM: "0"
+        run: ./scripts/build-app.sh
+
+      - name: Package release archive
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          ARCH="$(uname -m)"
+          ZIP_NAME="VortexMac-${TAG}-macos-${ARCH}.zip"
+          ditto -c -k --sequesterRsrc --keepParent VortexMac.app "$ZIP_NAME"
+          shasum -a 256 "$ZIP_NAME" > SHA256SUMS.txt
+          echo "ZIP_NAME=$ZIP_NAME" >> "$GITHUB_ENV"
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          cat <<'EOF' > release-notes.md
+          ### Install on macOS (Apple Silicon, macOS 14+)
+          1. Download `VortexMac.app` archive below and unzip it.
+          2. Move `VortexMac.app` to `/Applications`.
+          3. Because this build is not Apple-notarized yet, clear Gatekeeper quarantine once in Terminal:
+             ```sh
+             xattr -cr /Applications/VortexMac.app
+             ```
+          4. Open **VortexMac** from Applications (automatically registers `nxm://` handling when built locally via `./scripts/build-app.sh` or `./scripts/register-nxm.sh`).
+          EOF
+          gh release create "$TAG" "$ZIP_NAME" SHA256SUMS.txt \
+            --title "VortexMac $TAG" \
+            --notes-file release-notes.md
