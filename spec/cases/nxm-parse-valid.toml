@@ -1,0 +1,4 @@
+bin.name = "vortex-mac"
+args = ["nxm", "parse", "nxm://skyrimspecialedition/mods/266/files/166530?key=abc123&expires=1735689600&user_id=42"]
+status.code = 0
+fs.sandbox = true

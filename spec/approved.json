@@ -1,0 +1,109 @@
+{
+  "schema": "rust-anything/spec-approved@1",
+  "cases": {
+    "adapter-post-deploy": {
+      "hash": "76d5b20e7c3f74c2d2b098ed28fc1f36abfe174c9bfb36978fa1278b7c06012e",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "adapter-purge-restore": {
+      "hash": "b5f540bbd27def5c3d8f3961330009491eeb779b28822e34f4a3a67261265f13",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "bad-flag": {
+      "hash": "181247585ccbc2802c643651a850f6efe18deacc506cfb56ddc72011982d39a4",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "conflicts-detect": {
+      "hash": "56512587ed48eee9fc5a3d62ecd3b74bcf89d0a81f28656735421f3d7fe0e931",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "deploy-clone": {
+      "hash": "afdd81c472affdc9815e59d0d2e6a45ff8ad9dc495babc6f4ca6b3764a778765",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "deploy-refuses-unmanaged": {
+      "hash": "fb53548671d573157eedc20bd24d4efa92d29cbb9c18f15978745351fec6b9a7",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "deploy-symlink": {
+      "hash": "dd8e54ba5feb64583a325d6b00c8c228dcc3f22cded1dd41517f28db398c1855",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "fomod-parse-and-install": {
+      "hash": "1ca3910f8a807c84d86934bba72e220594c9a72db5133a35b031c88900ac79f6",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "game-add": {
+      "hash": "3a892451cb939bf67bcfef7dafd69690cf48eff01cd68f18206a518e39f467f6",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "game-add-missing-dir": {
+      "hash": "3ee813c497c3855d096151bd522357e67bdebe0674da34432e97cfe88dedcb36",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "game-add-with-domain": {
+      "hash": "06ca310b9a8addc0ca09e889c9c0035b61d88ed5656317db97d3625453c0e149",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "game-scan-fixtures": {
+      "hash": "d99b7956e7ec2be0b8df0bc2d7e73340389be594140e5b449d39fb33fea99a10",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "mod-install-7z": {
+      "hash": "bde693ec96bb873828d13abb44dd834947d0249340baacb665ce32c6b23bd5f1",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "mod-install-7z-traversal": {
+      "hash": "daab83766dffb9a1e0783f8def67841ad4886a562b04b6012eadb1b50f6ece56",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "mod-install-strip-root": {
+      "hash": "19ab4ce7aabf281c50eb2138e256dc7eea2f017fffd4a395e2bde8f8a7e2053f",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "mod-install-unicode": {
+      "hash": "4d205ce67bf090b9faba5d4e062453b49938f01455ce7a4a55c4f73b46f8d7ac",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "mod-install-unsupported-archive": {
+      "hash": "96e19a05e1c81d491ec4ce40325724d1869454c073fecdbcc0393772d0981b68",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "mod-install-zip": {
+      "hash": "a7a05f1baaf5ef8e9e5e4e9e75746faf3b91b9c11228a11cf22b36fe31b3e78d",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "mod-install-zipslip": {
+      "hash": "5129a9cb4312b7405ba954b3e7a84ce8cd15aa87659254ddae15639bab484398",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "mod-order": {
+      "hash": "6748fbdf9396c653319b2e423152ef9c7480ee2a7f33127bc827948a63a6a996",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "mod-order-out-of-range": {
+      "hash": "9cba1001837502c2cd79febc72e8723531d83ed1be3f98d8d27a770844fb354d",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "no-args": {
+      "hash": "96a9756e8b4106e0d6d774120c6a2d8212978d40a77f1a30f284978b165e4bdf",
+      "at": "2026-12-12T19:11:49Z"
+    },
+    "nxm-handle-unknown-domain": {
+      "hash": "b441ae357b96debf992dc408441ab032da8bb92aa9e7ae85ec1b9746e62466b0",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "nxm-parse-invalid": {
+      "hash": "c59b2c29b413403313279775e78685da5fbfc3e80ddfae42ed7455dc2680ab68",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "nxm-parse-valid": {
+      "hash": "90ccfa56ac516332084af1ebafb8b64b81e251d4e6db8b945e4c0e508f242556",
+      "at": "2026-12-12T20:35:52Z"
+    },
+    "purge-safe": {
+      "hash": "4630e9103f379e2c803c22d87c60e365fb984d2776fb19133a576915a4b8d21f",
+      "at": "2026-12-12T19:11:49Z"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "games": {
+    "skyrim": {
+      "target": "game",
+      "mods": [
+        {
+          "name": "patch",
+          "enabled": true
+        }
+      ],
+      "deployed": {
+        "patch.txt": "patch"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "games": {
+    "skyrim": {
+      "target": "game",
+      "mods": [
+        {
+          "name": "base",
+          "enabled": true
+        },
+        {
+          "name": "override",
+          "enabled": true
+        }
+      ],
+      "deployed": {}
+    }
+  }
+}

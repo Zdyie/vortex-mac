@@ -1,0 +1,10 @@
+{
+  "games": {
+    "stardew": {
+      "target": "game",
+      "domain": "stardewvalley",
+      "mods": [],
+      "deployed": {}
+    }
+  }
+}

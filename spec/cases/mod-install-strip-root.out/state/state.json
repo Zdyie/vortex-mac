@@ -1,0 +1,14 @@
+{
+  "games": {
+    "skyrim": {
+      "target": "game",
+      "mods": [
+        {
+          "name": "wrapped",
+          "enabled": true
+        }
+      ],
+      "deployed": {}
+    }
+  }
+}

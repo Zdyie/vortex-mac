@@ -1,0 +1,10 @@
+{
+  "games": {
+    "skyrim": {
+      "target": "game",
+      "domain": "skyrimspecialedition",
+      "mods": [],
+      "deployed": {}
+    }
+  }
+}

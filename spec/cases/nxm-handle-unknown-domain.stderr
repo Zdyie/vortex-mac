@@ -1,0 +1,1 @@
+error: no registered game for Nexus domain 'cyberpunk2077'; run: vortex-mac game add <game> <target_dir> --domain cyberpunk2077

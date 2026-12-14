@@ -1,0 +1,15 @@
+{
+  "games": {
+    "stardew": {
+      "target": "game",
+      "domain": "stardewvalley",
+      "mods": [
+        {
+          "name": "theme-fomod",
+          "enabled": true
+        }
+      ],
+      "deployed": {}
+    }
+  }
+}

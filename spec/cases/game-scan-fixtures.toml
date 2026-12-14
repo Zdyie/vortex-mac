@@ -1,0 +1,4 @@
+bin.name = "vortex-mac"
+args = ["game", "scan", "--steam-dir", "steam", "--documents-dir", "docs"]
+status.code = 0
+fs.sandbox = true

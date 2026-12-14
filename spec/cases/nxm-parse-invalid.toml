@@ -1,0 +1,4 @@
+bin.name = "vortex-mac"
+args = ["nxm", "parse", "https://nexusmods.com/skyrimspecialedition/mods/266"]
+status.code = 1
+fs.sandbox = true

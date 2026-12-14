@@ -1,0 +1,4 @@
+bin.name = "vortex-mac"
+args = ["--root", "state", "deploy", "skyrim", "--method", "symlink"]
+status.code = 0
+fs.sandbox = true

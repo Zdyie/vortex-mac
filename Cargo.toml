@@ -1,0 +1,43 @@
+[package]
+name = "vortex-mac"
+version = "0.1.0"
+edition = "2024"
+description = "Native macOS mod manager and CLI with APFS clone deployment, FOMOD support, and nxm:// handling"
+license = "MIT"
+repository = "https://github.com/Zdyie/vortex-mac"
+default-run = "vortex-mac"
+
+[features]
+default = []
+bridge = []
+gui = ["bridge", "dep:eframe"]
+
+[[bin]]
+name = "vortex-mac"
+path = "src/main.rs"
+
+[[bin]]
+name = "vortex-mac-bridge"
+path = "src/bin/vortex-mac-bridge.rs"
+required-features = ["bridge"]
+
+[[bin]]
+name = "vortex-mac-gui"
+path = "src/bin/vortex-mac-gui.rs"
+required-features = ["gui"]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+eframe = { version = "0.38", optional = true, default-features = false, features = ["glow", "default_fonts", "accesskit"] }
+rars = { version = "0.13", default-features = false }
+reflink-copy = "0.1"
+roxmltree = "0.21"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sevenz-rust2 = { version = "0.27", default-features = false, features = ["bzip2", "ppmd", "deflate"] }
+ureq = "3"
+url = "2"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+proptest = { version = "1", default-features = false, features = ["std"] }

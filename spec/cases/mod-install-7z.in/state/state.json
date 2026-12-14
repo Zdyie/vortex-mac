@@ -1,0 +1,9 @@
+{
+  "games": {
+    "skyrim": {
+      "target": "game",
+      "mods": [],
+      "deployed": {}
+    }
+  }
+}

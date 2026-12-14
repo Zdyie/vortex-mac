@@ -1,0 +1,4 @@
+bin.name = "vortex-mac"
+args = ["--root", "state", "mod", "install", "skyrim", "wrapped.zip", "--strip-root"]
+status.code = 0
+fs.sandbox = true

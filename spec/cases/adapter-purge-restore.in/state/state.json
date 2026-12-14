@@ -1,0 +1,18 @@
+{
+  "games": {
+    "bg3": {
+      "target": "larian/Mods",
+      "domain": "baldursgate3",
+      "mods": [
+        {
+          "name": "coolmod",
+          "enabled": true
+        }
+      ],
+      "deployed": {
+        "CoolMod.pak": "coolmod",
+        "info.json": "coolmod"
+      }
+    }
+  }
+}

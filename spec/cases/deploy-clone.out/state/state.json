@@ -1,0 +1,25 @@
+{
+  "games": {
+    "skyrim": {
+      "target": "game",
+      "mods": [
+        {
+          "name": "base",
+          "enabled": true
+        },
+        {
+          "name": "override",
+          "enabled": true
+        },
+        {
+          "name": "off",
+          "enabled": false
+        }
+      ],
+      "deployed": {
+        "base-only.txt": "base",
+        "textures/sky.dds": "override"
+      }
+    }
+  }
+}
